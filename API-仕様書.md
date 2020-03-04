@@ -1,9 +1,11 @@
-# PNN Data API について
+# Get PNN API について  
+ 
 ## Resource URL   
 https://192.168.2.105/api/get_pnn/  
 ##  Resource Information  
  | Question | Answer |  
- | ---- | --- |
+ | ---- | --- |  
+ | Http request method type | Get |
  | request format                 | json     |  
  | Requires authentication? | No       |  
  | Rate limited?                    | No       |  
