@@ -17,7 +17,11 @@ https://192.168.2.105/api/get_pnn/
   
  ## Example request  
 https://192.168.2.105/api/get_pnn/1/1/0/  
-  
+ 
+ ## Response data format  
+Pnn data object  
+ * Pnn data object に関しては "Pnn data object" wikiを参照.
+   
  ## Example response  
 ```php
 [
