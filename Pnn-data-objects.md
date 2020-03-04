@@ -19,5 +19,8 @@ Data Dictionary
 Data Dictionary  
  | Attribute | Type | Description |  
  | --- | --- | --- |  
- | id | int | user's id |  
- | username | |   
+ | id | int | User's id |  
+ | username | char | User's name in our service |    
+ | first_name | char | First name of user |  
+ | last_name | char | Last name of user |  
+ | login_count | int | The number of login count |  
