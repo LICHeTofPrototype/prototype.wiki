@@ -26,7 +26,24 @@ python3 manage.py shell
 exit()  
 * モデルクラスをimportすること   
   
-## クエリセットに関して  
+## クエリセットに関して 
+### foreign-key、many-to-manyやmany-to-oneで結びついたテーブルのidを取得する方法について  
+* foreign-keyに関して（book modelとpublisher modelが"n : 1"の関係にある場合）  
+```php
+publisher = book.publisher
+```
+  
+* many-to-manyに関して(book modelとauthorモデルが"n : m"の関係にある場合)  
+```php
+author = book.author.all()
+```
+  
+* many-to-oneの関係にある場合（publisher 1 : book n）
+```php
+book = publisher.book_set.all()
+```
+  
+### 条件を用いたクエリの取得  
 * AND条件で取得  
 products = Product.objects.filter(name="hoge", size="L")  
 * IN条件で取得（単一のカラムに対して複数の条件で検索したい場合）  
