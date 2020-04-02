@@ -54,6 +54,11 @@ products = Product.objects.filter(Q(name="hoge") | Q(age=30))
 参考URL  
 https://qiita.com/uenosy/items/54136aff0f6373957d22  
   
+* あるテーブルにセットされているfieldの確認コマンド  
+```
+user._meta.get_fields()
+```
+
 ## Testについて  
 * コマンド  
 Python3 manage.py test directory.appname.tests  
