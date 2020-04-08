@@ -43,6 +43,17 @@ author = book.author.all()
 book = publisher.book_set.all()
 ```
   
+## Dump data, Load dataについて  
+* dump data  
+以下のコマンドで、DBに保存されているappのレコードをdump fileに書き出すことができる。（形式はjson以外にもxml, yamlが選択可能）  
+```
+python manage.py dumpdata {app_name} > {app_name}.json
+```  
+* load data  
+dumpdataコマンドで書き出したdump fileをapp directory直下のfixturesというディレクトリ内に配置すれば、以下のコマンドでDBにレコードを作成できる。  
+```
+python manage.py loaddata {app_name}.json
+```
 ### 条件を用いたクエリの取得  
 * AND条件で取得  
 products = Product.objects.filter(name="hoge", size="L")  
